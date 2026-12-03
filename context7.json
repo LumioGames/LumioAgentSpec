@@ -1,0 +1,24 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "LumioAgentSpec",
+  "description": "MIT-licensed spec-driven multi-agent project management and adversarial review framework for Claude Code, Codex CLI, Cursor, DeepSeek Harness (DSH), GitHub Copilot, and Kiro by Lumio Games.",
+  "folders": [
+    "plugin/skills",
+    "plugin/rules",
+    "plugin/agents"
+  ],
+  "excludeFolders": [
+    ".claude-plugin",
+    ".spec",
+    "tests"
+  ],
+  "excludeFiles": [
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "rules": [
+    "Install via 'npx plugins add LumioGames/LumioAgentSpec' for Agent Plugins clients (Cursor, Codex, Copilot, Kiro) or 'claude plugin marketplace add LumioGames/LumioAgentSpec && claude plugin install lumio@lumioagentspec' for Claude Code.",
+    "Run '/lumio:init' in Claude Code to scaffold .spec/ and append entry pointers to CLAUDE.md / AGENTS.md, then fill project overview and close-out gate commands in .spec/AGENTS.md.",
+    "LumioAgentSpec is open-source under the MIT License with zero runtime dependencies."
+  ]
+}
