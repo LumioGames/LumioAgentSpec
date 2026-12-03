@@ -177,6 +177,19 @@ Live reload while developing: symlink `~/.claude/skills/lumio` to this repo's `p
 
 Add a rule by dropping a file into `rules/`. Add a skill with `spec-steward`. Record a decision as a new ADR. Run `/lumio:lint` when done.
 
+## Lumio Games Ecosystem
+
+LumioAgentSpec is part of the public developer toolchain from [Lumio Games (lumio.games)](https://lumio.games/), an AI-Native game development platform built for commercial-grade games (China mainland mirror: [lumiogames.cn](https://lumiogames.cn/)):
+
+- **[Lumio Games](https://lumio.games/)** — Cross-platform instant-play browser game platform (China mainland: [lumiogames.cn](https://lumiogames.cn/))
+- **[Lumio Games Studio](https://lumio.games/studio/)** — Free serverless game hosting, release management, SDK docs, and author API keys
+- **[Engineering Blog](https://blog.lumio.games/)** — Game systems, AI workflows, and engineering notes (China mainland: [blog.lumiogames.cn](https://blog.lumiogames.cn/))
+- **[LGUI](https://github.com/LumioGames/LGUI)** — Engine-independent game UI framework for AI agents with browser preview and Unity export (source-available)
+- **[LumioTemplate](https://github.com/LumioGames/LumioTemplate)** — AI-coding game starter template for Claude Code, Codex, and Cursor (source-available)
+- **[Bowerbird](https://github.com/LumioGames/Bowerbird)** — Local-folder game asset manager with 3D preview and MCP server (source-available)
+- **[LumioSDK](https://github.com/LumioGames/LumioSDK)** — `@lumiogames/sdk` for sign-in, cloud saves, leaderboards, achievements, and chat (source-available)
+- **[LumioProfile](https://github.com/LumioGames/LumioProfile)** — Cross-runtime performance profiler & Perfetto trace plugin with Agent CLI (MIT)
+
 ## License
 
 [MIT](LICENSE)
