@@ -16,5 +16,20 @@
     "code-review",
     "tdd",
     "spec"
-  ]
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "LumioAgentSpec",
+        "shortDescription": "Spec-driven multi-agent workflow & adversarial review",
+        "developerName": "LumioGames",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "composerIcon": "./assets/icon.svg"
+      }
+    }
+  }
 }
