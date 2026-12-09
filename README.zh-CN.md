@@ -184,6 +184,7 @@ LumioAgentSpec 是 [Lumio Games（lumiogames.cn）](https://lumiogames.cn/) 面�
 - **[Lumio Games 官网](https://lumiogames.cn/)** — 跨平台浏览器即点即玩的 AI Native 游戏平台（海外：[lumio.games](https://lumio.games/)）
 - **[创作中心（Studio）](https://lumiogames.cn/studio/)** — 免费免服务器游戏托管、版本发布、SDK 文档与作者 API 密钥
 - **[技术博客](https://blog.lumiogames.cn/)** — 游戏系统、AI 工作流与工程实践笔记（海外：[blog.lumio.games](https://blog.lumio.games/)）
+- **[开发者知识库（Wiki）](https://wiki.lumiogames.cn/)** — 《Vibe Games: All You Need》AI 游戏研发与全球 15 平台合规上架指南（海外 4 语：[wiki.lumio.games](https://wiki.lumio.games/)）
 - **[LGUI](https://github.com/LumioGames/LGUI)** — 面向 AI Agent 的跨引擎游戏 UI 框架，不依赖引擎、支持浏览器预览并导出至 Unity（源码公开）
 - **[LumioTemplate](https://github.com/LumioGames/LumioTemplate)** — 面向 AI 编程的跨平台游戏开发脚手架（源码公开）
 - **[Bowerbird](https://github.com/LumioGames/Bowerbird)** — 本地文件夹即资产库、支持 3D 预览与 MCP 接口的游戏资产管理器（源码公开）
